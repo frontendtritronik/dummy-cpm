@@ -1,0 +1,8 @@
+# Ignore everything by default to speed up Docker context transfer
+*
+
+# Explicitly allow only what the Nginx image needs
+!dist/
+!nginx.conf
+!scripts/
+!scripts/40-runtime-env.sh

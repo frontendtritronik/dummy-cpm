@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local environment
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+node_modules
+.pnpm-store/
+dist
+dist-ssr
+.scannerwork/
+.gitnexus/
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+coverage
+
+# Cache & temporary files
+__pycache__/
+.cache/
+.figma/data/cache/
+# Mirror skill dihasilkan oleh `pnpm run skills:sync` dari .agents/skills
+.claude/skills/
+scratch/
+scratch_*
+scratch.*

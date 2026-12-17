@@ -1,0 +1,2 @@
+# Hasil generate TanStack Router selalu ditulis LF; samakan dengan checkout agar tidak tampil berubah.
+src/app/routeTree.gen.ts text eol=lf
